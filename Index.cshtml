@@ -1,0 +1,12 @@
+﻿@model DeptDetailsVM
+
+<h2>Department: @Model.DeptName</h2>
+<p>Status: <b>@Model.DeptState</b></p>
+
+<label>Students (> 25 years):</label>
+<select class="form-control">
+    @foreach (var name in Model.SeniorStudents)
+    {
+        <option>@name</option>
+    }
+</select>
